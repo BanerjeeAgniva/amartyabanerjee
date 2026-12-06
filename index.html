@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en" data-page="home">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Amartya Banerjee — Graphic Designer</title>
+  <meta name="description" content="Amartya Banerjee — graphic designer crafting brands with purpose. Brand identity, strategy, web and graphic design for startups and businesses." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fragment+Mono&family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body data-page="home">
+  <header id="site-header"></header>
+
+  <main>
+    <!-- HERO -->
+    <section class="hero" id="top">
+      <div class="hero-img"><img src="assets/framer/hero.jpg" alt="" fetchpriority="high" /></div>
+      <h1 class="hero-line">Crafting Brands with Purpose</h1>
+      <div class="hero-foot">
+        <span class="year">2026</span>
+        <span class="tag">Crafting unforgettable brand experiences for startups and businesses</span>
+      </div>
+    </section>
+
+    <!-- WORK -->
+    <section class="block" id="work">
+      <div class="wrap">
+        <div class="eyebrow"><h2>Work</h2><span class="note mono">(Selected Projects)</span></div>
+        <div class="grid-2" id="work-grid"></div>
+        <a class="seeall" href="all-projects/">See All Work →</a>
+      </div>
+    </section>
+
+    <!-- SERVICES -->
+    <section class="block" id="service">
+      <div class="wrap">
+        <div class="eyebrow"><h2>Service</h2><span class="note mono">(What I do)</span></div>
+        <div class="acc" id="services"></div>
+        <p class="services-tail">I help brands find their voice, shape their story, and show up with confidence.</p>
+      </div>
+    </section>
+
+    <!-- TRUSTED BY -->
+    <section class="block" id="trusted" style="padding-block:clamp(2rem,5vw,4rem)">
+      <div class="wrap"><div class="eyebrow"><h2 style="font-size:clamp(1.1rem,2.4vw,1.6rem)">Trusted by</h2><span class="note mono">(Placeholder — add real clients)</span></div></div>
+      <div class="marquee"><div class="marquee-track" id="clients-track"></div></div>
+    </section>
+
+    <!-- STATS -->
+    <section class="block" id="numbers">
+      <div class="wrap">
+        <div class="eyebrow"><span class="note mono">(The numbers)</span></div>
+        <div class="stats" id="stats"></div>
+      </div>
+    </section>
+
+    <!-- TESTIMONIALS -->
+    <section class="block" id="testi">
+      <div class="wrap">
+        <div class="eyebrow"><h2>Testimonials</h2><span class="note mono">(What people say — placeholder)</span></div>
+        <div class="tgrid" id="testimonials"></div>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="block" id="faq-sec">
+      <div class="wrap">
+        <div class="eyebrow"><h2>FAQ</h2><span class="note mono">(Frequently Asked Questions)</span></div>
+        <div class="acc" id="faq"></div>
+      </div>
+    </section>
+
+    <!-- PLAYGROUND TEASER -->
+    <section class="block" id="pg">
+      <div class="wrap">
+        <div class="eyebrow"><h2>Playground</h2><span class="note mono">(Enter my mind)</span></div>
+        <div class="pg-teaser-grid" id="pg-teaser"></div>
+        <a class="seeall" href="playground/">Enter my mind →</a>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section class="contact" id="contact">
+      <span class="mono">Let's make something unforgettable</span>
+      <h2>Get in touch</h2>
+      <!-- TODO: real email + social links live in js/data.js -->
+      <a class="email" href="mailto:hello@example.com">hello@example.com</a>
+      <div class="socials">
+        <a href="#" target="_blank" rel="noopener">Instagram</a>
+        <a href="#" target="_blank" rel="noopener">LinkedIn</a>
+        <a href="#" target="_blank" rel="noopener">Behance</a>
+      </div>
+    </section>
+  </main>
+
+  <footer id="site-footer"></footer>
+  <script src="js/data.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
